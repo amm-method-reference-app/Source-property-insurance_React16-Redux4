@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Property Insurance Management (demo) - project summary</title>
+<style>
+  body { font-family: Arial, Helvetica, sans-serif; margin: 2rem auto; max-width: 960px; padding: 0 1rem; color: #1d2733; line-height: 1.45; }
+  h1 { font-size: 1.6rem; margin-bottom: 0.2rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; border-bottom: 1px solid #d0d7de; padding-bottom: 0.2rem; }
+  table { border-collapse: collapse; width: 100%; margin: 0.6rem 0; font-size: 0.92rem; }
+  th, td { border: 1px solid #d0d7de; padding: 0.35rem 0.5rem; text-align: left; vertical-align: top; }
+  th { background: #f3f5f8; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .warn { background: #fff4e5; border-left: 4px solid #d97706; padding: 0.5rem 0.8rem; }
+  .ok { color: #166534; font-weight: bold; }
+  .no { color: #991b1b; font-weight: bold; }
+  nav a { margin-right: 0.9rem; }
+  code { background: #f3f5f8; padding: 0 0.2rem; }
+</style>
+</head>
+<body>
+
+<h1>Property Insurance Management (demo)</h1>
+<p>Synthetic-data training system. Not for production use.</p>
+<nav>
+  <a href="../README.md">README</a>
+  <a href="status.md">Status</a>
+  <a href="architecture.md">Architecture</a>
+  <a href="limitations.md">Limitations</a>
+  <a href="token-usage-and-time.html">Token usage and time</a>
+</nav>
+
+<h2>What has and has not been run</h2>
+<div class="warn">
+  <p><strong>Verified by execution:</strong> the full Jest suite (18 suites, 274 tests, all passing after the last code edit), a production client build, the database reset, init and seed, the API started on loopback, the end-to-end browser run (182 passed, 0 failed; 175 screenshots in <code>screen/</code>), and the PowerShell start, stop and environment-check scripts.</p>
+  <p><strong>Not run:</strong> any historical operating system, a clean-checkout install, backup and restore, the job scheduler timer, the browser print dialog, and an in-place upgrade of an older demo database. The earlier unexplained 39-failure run has a probable cause (a Jest timeout setting that was ignored) that is consistent with it but not proven; see the status document.</p>
+  <p><strong>Size:</strong> 9,920 code lines of application plus test code, inside the 8,500 to 11,500 reference range. Agent-level commission accounting and claim-level reinsurance recoveries are still not built.</p>
+</div>
+
+<h2>Stack</h2>
+<table>
+  <tr><th>Layer</th><th>Technology and version</th></tr>
+  <tr><td>Runtime</td><td>Node.js 14.15.1 (end of life 2023-04-30)</td></tr>
+  <tr><td>API</td><td>Express 4.17.1 on 127.0.0.1</td></tr>
+  <tr><td>Database</td><td>SQLite file via sqlite3 5.0.0 (SQLite 3.31.1)</td></tr>
+  <tr><td>Client</td><td>React 16.14.0 class components, Redux 4.0.5, react-redux 7.2.2, redux-thunk 2.3.0</td></tr>
+  <tr><td>Build and test</td><td>webpack 4.44.2, Babel 7.12, Jest 26.6.3, supertest 4.0.2, puppeteer-core 5.5.0 (local Edge)</td></tr>
+</table>
+<p>Full list with sources: <a href="dependencies.md">dependencies.md</a> and <a href="research-log.md">research-log.md</a>.</p>
+
+<h2>Measured size</h2>
+<p>Measured with <code>node scripts/loc.js</code>, counting nonblank lines that are not comment-only.</p>
+<table>
+  <tr><th>Category</th><th class="num">Files</th><th class="num">Code lines</th><th class="num">Physical lines</th></tr>
+  <tr><td>Application (server, client/src, scripts)</td><td class="num">61</td><td class="num">5,995</td><td class="num">6,909</td></tr>
+  <tr><td>Tests (server, client, end-to-end)</td><td class="num">22</td><td class="num">3,925</td><td class="num">4,472</td></tr>
+  <tr><td><strong>Application + tests</strong></td><td class="num"><strong>83</strong></td><td class="num"><strong>9,920</strong></td><td class="num"><strong>11,381</strong></td></tr>
+  <tr><td>Design (HTML and CSS)</td><td class="num">2</td><td class="num">82</td><td class="num">82</td></tr>
+  <tr><td>SQL (schema)</td><td class="num">1</td><td class="num">297</td><td class="num">343</td></tr>
+  <tr><td>Config and scripts</td><td class="num">9</td><td class="num">198</td><td class="num">228</td></tr>
+</table>
+<p class="ok">Target: 8,500 to 11,500 code lines. Measured 9,920, which is inside the range (1,420 lines above the floor). A line count is not a completeness claim; see the scope section.</p>
+
+<h2>Test results</h2>
+<table>
+  <tr><th>Check</th><th>Result</th><th>Status</th></tr>
+  <tr><td>npm test (Jest, server and client projects)</td><td>18 suites, 274 tests passing (200 server, 74 client)</td><td class="ok">Verified by execution</td></tr>
+  <tr><td>End-to-end browser run (Edge 159, 1024 x 768)</td><td>182 passed, 0 failed; 175 screenshots in screen/</td><td class="ok">Verified by execution</td></tr>
+  <tr><td>Earlier browser acceptance (tests/e2e/acceptance.js)</td><td>42 passed, 0 failed; 14 screenshots in docs/evidence/</td><td class="ok">Verified by execution</td></tr>
+  <tr><td>Production client build</td><td>Exit 0</td><td class="ok">Verified by execution</td></tr>
+  <tr><td>Earlier 39-failure run</td><td>Probable cause found (Jest 5-second default timeout applied to suites that seed scrypt-hashed users); original log not kept</td><td class="no">Not proven</td></tr>
+  <tr><td>Historical OS and workstation</td><td>Not tested</td><td class="no">Not run</td></tr>
+  <tr><td>Clean-checkout install</td><td>Not yet run</td><td class="no">Not run</td></tr>
+</table>
+
+<h2>Seed data</h2>
+<table>
+  <tr><th>Table</th><th class="num">Rows</th></tr>
+  <tr><td>users</td><td class="num">10</td></tr>
+  <tr><td>customers</td><td class="num">100</td></tr>
+  <tr><td>properties</td><td class="num">150</td></tr>
+  <tr><td>policies</td><td class="num">150</td></tr>
+  <tr><td>invoices</td><td class="num">130</td></tr>
+  <tr><td>payments</td><td class="num">113</td></tr>
+  <tr><td>refunds</td><td class="num">10</td></tr>
+  <tr><td>claims</td><td class="num">60</td></tr>
+  <tr><td>claim_payments</td><td class="num">24</td></tr>
+  <tr><td>claim_activity</td><td class="num">111</td></tr>
+  <tr><td>moratoriums</td><td class="num">3</td></tr>
+  <tr><td>rating_factors</td><td class="num">10</td></tr>
+  <tr><td>treaties</td><td class="num">2</td></tr>
+  <tr><td>documents</td><td class="num">6</td></tr>
+  <tr><td>correspondence_templates</td><td class="num">4</td></tr>
+  <tr><td>correspondence</td><td class="num">4</td></tr>
+  <tr><td>tasks</td><td class="num">8</td></tr>
+  <tr><td>diary_entries</td><td class="num">6</td></tr>
+  <tr><td>notifications</td><td class="num">10</td></tr>
+</table>
+
+<h2>Scope</h2>
+<p><span class="ok">Implemented and tested:</span> customers and properties; quote, referral, bind, endorsement, cancellation and reinstatement; moratoriums and rating-factor maintenance; claims (notice, assignment, reserve, payment, recovery, denial, fraud review); invoices, payments, refunds and payment plans with approval thresholds; reinsurance treaties and cession reports; documents and letters (simulated send); tasks, diaries and notifications; reports with CSV export; users, administrator password reset, audit and six batch jobs. The report print button and stylesheet are present but checked by reading only.</p>
+<p><span class="ok">Commission report:</span> a flat-rate commission by underwriter for a calendar month, verified in the end-to-end run.</p>
+<p><span class="no">Not implemented:</span> agent-level commission accounting, claim-level reinsurance recoveries, self-service "forgot password", and real e-mail or post (letters are a labelled local simulation). Earlier versions of this page wrongly listed administrator password reset as missing; it was already implemented and is now tested.</p>
+<p>Screenshots and the results file from the latest end-to-end run are in <code>screen/</code> (<a href="../screen/index.md">index</a>).</p>
+
+<h2>Architecture</h2>
+<p>A React class-component single-page app is built into <code>dist/</code> and served by Express with a JSON API under <code>/api</code>. The server layers are HTTP, services, domain rules, security, SQLite access and batch jobs. See <a href="architecture.md">architecture.md</a> for the diagram.</p>
+
+<h2>Documents</h2>
+<ul>
+  <li><a href="../README.md">README</a> and <a href="status.md">status</a></li>
+  <li><a href="install.md">Install</a>, <a href="operations.md">operations</a>, <a href="troubleshooting.md">troubleshooting</a>, <a href="backup-restore.md">backup and restore</a></li>
+  <li><a href="network-matrix.md">Network matrix</a>, <a href="dependencies.md">dependencies</a>, <a href="research-log.md">research log</a></li>
+  <li><a href="reference-workflow-mapping.md">Workflow mapping</a>, <a href="limitations.md">limitations</a></li>
+  <li><a href="token-usage-and-time.html">Token usage and time</a></li>
+</ul>
+
+</body>
+</html>

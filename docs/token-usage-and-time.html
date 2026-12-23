@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token usage and time - property insurance demo</title>
+<style>
+  body { font-family: Arial, Helvetica, sans-serif; margin: 2rem auto; max-width: 960px; padding: 0 1rem; color: #1d2733; line-height: 1.45; }
+  h1 { font-size: 1.6rem; margin-bottom: 0.2rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; border-bottom: 1px solid #d0d7de; padding-bottom: 0.2rem; }
+  table { border-collapse: collapse; width: 100%; margin: 0.6rem 0; font-size: 0.92rem; }
+  th, td { border: 1px solid #d0d7de; padding: 0.35rem 0.5rem; text-align: left; vertical-align: top; }
+  th { background: #f3f5f8; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .note { background: #eef4ff; border-left: 4px solid #2563eb; padding: 0.5rem 0.8rem; }
+  .unavail { color: #6b7280; font-style: italic; }
+  nav a { margin-right: 0.9rem; }
+</style>
+</head>
+<body>
+
+<h1>Token usage and time</h1>
+<p>Records for the build of this project. Only data available from records is shown. Anything not recorded is labelled unavailable. No cost is estimated.</p>
+<nav>
+  <a href="project-summary.html">Project summary</a>
+  <a href="status.md">Status</a>
+</nav>
+
+<h2>Source and method</h2>
+<div class="note">
+  <p><strong>Usage source:</strong> the session transcript file for this build (one JSON Lines file). Each assistant message carries a usage record. Records were <strong>deduplicated by message id</strong>, so a message repeated in the log is counted once.</p>
+  <p><strong>Time source:</strong> timestamps on every transcript record. Wall-clock span is first to last record. Active time sums the gaps between consecutive records that are 10 minutes or less.</p>
+  <p><strong>Scope:</strong> this transcript covers the session shown. It does not include other sessions, and it is not an account-wide usage report.</p>
+</div>
+
+<h2>Token totals (deduplicated)</h2>
+<table>
+  <tr><th>Measure</th><th class="num">Tokens</th></tr>
+  <tr><td>Unique assistant messages with usage</td><td class="num">449</td></tr>
+  <tr><td>Input tokens (uncached)</td><td class="num">138,596</td></tr>
+  <tr><td>Cache write tokens</td><td class="num">2,962,701</td></tr>
+  <tr><td>Cache read tokens</td><td class="num">46,000,638</td></tr>
+  <tr><td>Output tokens</td><td class="num">1,250,194</td></tr>
+</table>
+<p>Model recorded on every message: <code>claude-advantage-assist</code>.</p>
+
+<h2>Time</h2>
+<table>
+  <tr><th>Measure</th><th class="num">Value</th></tr>
+  <tr><td>Wall-clock span, first to last transcript record</td><td class="num">372.0 minutes</td></tr>
+  <tr><td>Active time (gaps of 10 minutes or less)</td><td class="num">228.9 minutes</td></tr>
+</table>
+<p>The span covers the transcript from 05:22 to 11:34 UTC on 2026-12-22. The figures were recomputed from the transcript at that last record, so later work in this session is not included. An earlier reading at 07:13 UTC (3,412 records, 284 messages, 110.5 minutes) is superseded. The 5,291 records parsed without error.</p>
+
+<h2>Context window (current session)</h2>
+<table>
+  <tr><th>Measure</th><th class="num">Value</th></tr>
+  <tr><td>Tokens in the context window</td><td class="unavail">Unavailable for the end of this work. An earlier reading (115,491 of 200,000, 58%) was taken before the session was compacted and is not current.</td></tr>
+</table>
+
+<h2>Plan limits and cost</h2>
+<table>
+  <tr><th>Measure</th><th>Status</th></tr>
+  <tr><td>Plan usage limits (5-hour, weekly, per model)</td><td class="unavail">Not applicable: inference goes through the organization's own provider, so no plan limit applies.</td></tr>
+  <tr><td>Monetary cost</td><td class="unavail">Unavailable. No price or billing record was available, so no cost is stated.</td></tr>
+  <tr><td>Usage across other sessions or the account</td><td class="unavail">Unavailable from the records used here.</td></tr>
+</table>
+
+<h2>Where each figure came from</h2>
+<ul>
+  <li>Token totals: sum of <code>usage</code> fields on assistant records, counted once per message id.</li>
+  <li>Time: min and max of record timestamps, and the sum of gaps of 10 minutes or less.</li>
+  <li>Recomputed by a small Node script that reads the transcript and applies the same rules. The script is <code>C:\AMM\_tools\usage.js</code>, outside the project.</li>
+  <li>Context window: not re-measured; see the table.</li>
+</ul>
+<p>Related: <a href="project-summary.html">project summary</a>, <a href="status.md">status</a>.</p>
+
+</body>
+</html>

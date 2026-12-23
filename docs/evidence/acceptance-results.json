@@ -1,0 +1,218 @@
+{
+  "baseUrl": "http://127.0.0.1:3100",
+  "ranAt": "2026-12-22T07:05:57.571Z",
+  "passed": 42,
+  "failed": 0,
+  "results": [
+    {
+      "name": "Login screen shows sign-in form",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Wrong password is rejected with a generic message",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Underwriter signs in",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Underwriter sees Policies but not Administration",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Customer search returns rows",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Customer detail shows properties and policies",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Policy search lists bound policies",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Policy detail shows history and invoices",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Quote worksheet shows premium and factors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Claims adjuster signs in",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Claim search lists claims",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Claim detail shows payments and activity",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Billing clerk signs in",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Invoice list is shown",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Billing clerk sees the refund form",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Viewer signs in",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Viewer sees no refund or payment forms (authorization denial in UI)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Viewer sees no claim action buttons",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Supervisor signs in",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Report renders with generated time",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Export CSV is enabled after a report is run",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Administrator signs in",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Admin user list is shown",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Audit log is shown",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Batch job run reports its outcome",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Underwriter signs in to the new areas",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Underwriting shows the referral queue and rating factors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Underwriting shows seeded moratoriums",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Supervisor signs in to reinsurance",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Reinsurance lists the seeded treaties",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Cession report shows the quota share row",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Adjuster signs in to documents",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Documents view loads the correspondence templates",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Letters list shows a sent letter",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Tasks show the open list with a Complete action",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Notifications list is shown",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Viewer signs in",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Viewer has no Tasks and diary menu item",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Keyboard focus moves to an interactive control",
+      "ok": true,
+      "detail": "BUTTON"
+    },
+    {
+      "name": "API unavailable shows a safe error message",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Error message exposes no stack trace",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "No browser console errors besides blocked requests",
+      "ok": true,
+      "detail": "Failed to load resource: the server responded with a status of 404 (Not Found) | Failed to load resource: the server responded with a status of 401 (Unauthorized) | Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    }
+  ]
+}

@@ -1,0 +1,1101 @@
+{
+  "baseUrl": "http://127.0.0.1:3100",
+  "ranAt": "2026-12-22T09:26:11.473Z",
+  "passed": 182,
+  "failed": 0,
+  "screenshots": 175,
+  "results": [
+    {
+      "name": "Sign-in screen shows the form and the demo-credentials hint",
+      "ok": true,
+      "detail": "",
+      "screenshot": "01-login-screen.png"
+    },
+    {
+      "name": "Wrong password is rejected with a generic message",
+      "ok": true,
+      "detail": "",
+      "screenshot": "02-login-wrong-password.png"
+    },
+    {
+      "name": "Unknown user gets the same generic message (no user enumeration)",
+      "ok": true,
+      "detail": "",
+      "screenshot": "03-login-unknown-user.png"
+    },
+    {
+      "name": "Keyboard-only sign-in works (autofocus, Tab, Enter)",
+      "ok": true,
+      "detail": "",
+      "screenshot": "04-login-keyboard-only.png"
+    },
+    {
+      "name": "Header shows the signed-in name and role plus the synthetic-data badge",
+      "ok": true,
+      "detail": "",
+      "screenshot": "05-header-identity.png"
+    },
+    {
+      "name": "Reloading the page requires signing in again (token kept in memory only)",
+      "ok": true,
+      "detail": "",
+      "screenshot": "06-reload-needs-signin.png"
+    },
+    {
+      "name": "Sign out returns to the sign-in screen",
+      "ok": true,
+      "detail": "",
+      "screenshot": "07-signed-out.png"
+    },
+    {
+      "name": "Administrator signs in",
+      "ok": true,
+      "detail": "",
+      "screenshot": "08-admin-dashboard.png"
+    },
+    {
+      "name": "Users tab lists the seeded accounts",
+      "ok": true,
+      "detail": "",
+      "screenshot": "09-admin-users.png"
+    },
+    {
+      "name": "Create user tester: one-time temporary password is shown",
+      "ok": true,
+      "detail": "",
+      "screenshot": "10-admin-user-created-tester.png"
+    },
+    {
+      "name": "Create user locker: one-time temporary password is shown",
+      "ok": true,
+      "detail": "",
+      "screenshot": "11-admin-user-created-locker.png"
+    },
+    {
+      "name": "Duplicate username is rejected",
+      "ok": true,
+      "detail": "",
+      "screenshot": "12-admin-duplicate-user.png"
+    },
+    {
+      "name": "Invalid username format is blocked by the form",
+      "ok": true,
+      "detail": "",
+      "screenshot": "13-admin-invalid-username.png"
+    },
+    {
+      "name": "Five failures lock the account; even the right password is refused",
+      "ok": true,
+      "detail": "",
+      "screenshot": "14-lockout-account-locked.png"
+    },
+    {
+      "name": "Administrator resets the locked user and receives a new temporary password",
+      "ok": true,
+      "detail": "",
+      "screenshot": "15-admin-reset-password.png"
+    },
+    {
+      "name": "Reset clears the lock and forces a password change before anything else",
+      "ok": true,
+      "detail": "",
+      "screenshot": "16-forced-change-screen.png"
+    },
+    {
+      "name": "No navigation is offered until the password is changed",
+      "ok": true,
+      "detail": "nav items: 0",
+      "screenshot": "17-forced-change-no-menu.png"
+    },
+    {
+      "name": "Mismatched confirmation is refused",
+      "ok": true,
+      "detail": "",
+      "screenshot": "18-forced-change-mismatch.png"
+    },
+    {
+      "name": "A password with no digit is refused by the server",
+      "ok": true,
+      "detail": "New password must be at least 10 characters with a letter and a digit",
+      "screenshot": "19-forced-change-weak-password.png"
+    },
+    {
+      "name": "A valid new password signs the user out to sign in again",
+      "ok": true,
+      "detail": "",
+      "screenshot": "20-forced-change-done.png"
+    },
+    {
+      "name": "The old temporary password no longer works",
+      "ok": true,
+      "detail": "",
+      "screenshot": "21-forced-change-old-password-rejected.png"
+    },
+    {
+      "name": "Signing in with the new password reaches the dashboard",
+      "ok": true,
+      "detail": "",
+      "screenshot": "22-forced-change-signed-in.png"
+    },
+    {
+      "name": "My password screen is available from the menu",
+      "ok": true,
+      "detail": "",
+      "screenshot": "23-my-password-screen.png"
+    },
+    {
+      "name": "Wrong current password is refused",
+      "ok": true,
+      "detail": "",
+      "screenshot": "24-my-password-wrong-current.png"
+    },
+    {
+      "name": "Voluntary password change works and the new password signs in",
+      "ok": true,
+      "detail": "",
+      "screenshot": "25-my-password-changed.png"
+    },
+    {
+      "name": "Administrator disables the user",
+      "ok": true,
+      "detail": "",
+      "screenshot": "26-admin-user-disabled.png"
+    },
+    {
+      "name": "A disabled user's open session ends on the next action",
+      "ok": true,
+      "detail": "",
+      "screenshot": "27-session-ended-by-disable.png"
+    },
+    {
+      "name": "A disabled user cannot sign in (generic message)",
+      "ok": true,
+      "detail": "",
+      "screenshot": "28-disabled-user-login.png"
+    },
+    {
+      "name": "Administrator re-enables the user",
+      "ok": true,
+      "detail": "",
+      "screenshot": "29-admin-user-enabled.png"
+    },
+    {
+      "name": "The re-enabled user signs in again",
+      "ok": true,
+      "detail": "",
+      "screenshot": "30-enabled-user-login.png"
+    },
+    {
+      "name": "Administrator signs out",
+      "ok": true,
+      "detail": "",
+      "screenshot": "31-admin-signed-out.png"
+    },
+    {
+      "name": "Underwriter signs in",
+      "ok": true,
+      "detail": "",
+      "screenshot": "32-uw-dashboard.png"
+    },
+    {
+      "name": "Underwriter sees Policies and Underwriting but not Administration",
+      "ok": true,
+      "detail": "",
+      "screenshot": "33-uw-menu.png"
+    },
+    {
+      "name": "Customer search returns rows",
+      "ok": true,
+      "detail": "",
+      "screenshot": "34-customers-search.png"
+    },
+    {
+      "name": "Customer detail shows properties and policies",
+      "ok": true,
+      "detail": "",
+      "screenshot": "35-customer-detail.png"
+    },
+    {
+      "name": "An empty search shows an empty-state message",
+      "ok": true,
+      "detail": "",
+      "screenshot": "36-customers-empty-search.png"
+    },
+    {
+      "name": "New customer is created and its detail opens",
+      "ok": true,
+      "detail": "",
+      "screenshot": "37-customer-created.png"
+    },
+    {
+      "name": "Duplicate customer e-mail is rejected",
+      "ok": true,
+      "detail": "",
+      "screenshot": "38-customer-duplicate.png"
+    },
+    {
+      "name": "Add a low flood-risk property",
+      "ok": true,
+      "detail": "",
+      "screenshot": "39-property-added-low.png"
+    },
+    {
+      "name": "Add a high flood-risk property",
+      "ok": true,
+      "detail": "",
+      "screenshot": "40-property-added-high.png"
+    },
+    {
+      "name": "Duplicate property address is rejected",
+      "ok": true,
+      "detail": "",
+      "screenshot": "41-property-duplicate.png"
+    },
+    {
+      "name": "The customer now lists three properties",
+      "ok": true,
+      "detail": "3 properties",
+      "screenshot": "42-customer-three-properties.png"
+    },
+    {
+      "name": "Q1: quote worksheet rates a normal risk as QUOTED (no referral)",
+      "ok": true,
+      "detail": "POL000151 QUOTED",
+      "screenshot": "44-quote1-saved.png"
+    },
+    {
+      "name": "Q1: only a QUOTED policy offers Bind",
+      "ok": true,
+      "detail": "",
+      "screenshot": "45-quote1-detail.png"
+    },
+    {
+      "name": "Q1: bind creates the policy and a premium invoice",
+      "ok": true,
+      "detail": "",
+      "screenshot": "46-quote1-bound.png"
+    },
+    {
+      "name": "Q1: the bind raised one premium invoice",
+      "ok": true,
+      "detail": "1 invoice row(s)",
+      "screenshot": "47-quote1-invoice.png"
+    },
+    {
+      "name": "Endorsement above the maximum sum insured is refused",
+      "ok": true,
+      "detail": "",
+      "screenshot": "48-endorse-over-limit.png"
+    },
+    {
+      "name": "Endorsement applies and raises an adjustment invoice",
+      "ok": true,
+      "detail": "",
+      "screenshot": "49-endorse-applied.png"
+    },
+    {
+      "name": "Q1: the policy now has two invoices",
+      "ok": true,
+      "detail": "",
+      "screenshot": "50-endorse-two-invoices.png"
+    },
+    {
+      "name": "Q2: HIGH flood zone is referred to underwriting",
+      "ok": true,
+      "detail": "POL000152 REFERRED",
+      "screenshot": "52-quote2-referred.png"
+    },
+    {
+      "name": "Q2: referral approved on the policy screen returns it to QUOTED",
+      "ok": true,
+      "detail": "",
+      "screenshot": "53-quote2-approved.png"
+    },
+    {
+      "name": "Q3: sum insured above 1,500,000.00 is referred",
+      "ok": true,
+      "detail": "POL000153 REFERRED",
+      "screenshot": "55-quote3-referred.png"
+    },
+    {
+      "name": "Q4: the maximum sum insured (5,000,000.00) is accepted and referred",
+      "ok": true,
+      "detail": "POL000154 REFERRED",
+      "screenshot": "57-quote4-referred.png"
+    },
+    {
+      "name": "A sum insured above 5,000,000.00 is refused",
+      "ok": true,
+      "detail": "",
+      "screenshot": "58-quote-over-maximum.png"
+    },
+    {
+      "name": "Referral queue lists the new referred quotes",
+      "ok": true,
+      "detail": "",
+      "screenshot": "59-referral-queue.png"
+    },
+    {
+      "name": "Q3: decline from the queue (prompt for the note) removes it from the queue",
+      "ok": true,
+      "detail": "",
+      "screenshot": "60-referral-declined.png"
+    },
+    {
+      "name": "Q4: approve from the queue returns it to QUOTED",
+      "ok": true,
+      "detail": "",
+      "screenshot": "61-referral-approved.png"
+    },
+    {
+      "name": "Q4: a QUOTED policy opens with a Bind action",
+      "ok": true,
+      "detail": "",
+      "screenshot": "62-q4-quoted.png"
+    },
+    {
+      "name": "Q4: bound",
+      "ok": true,
+      "detail": "",
+      "screenshot": "63-q4-bound.png"
+    },
+    {
+      "name": "Q4: cancellation refund of 500.00 or more needs an approver",
+      "ok": true,
+      "detail": "",
+      "screenshot": "64-q4-cancel-needs-approver.png"
+    },
+    {
+      "name": "Q4: a wrong approver password is refused and the session stays open",
+      "ok": true,
+      "detail": "",
+      "screenshot": "65-q4-cancel-wrong-approver.png"
+    },
+    {
+      "name": "Q4: an approver without billing approval rights is refused",
+      "ok": true,
+      "detail": "",
+      "screenshot": "66-q4-cancel-unqualified-approver.png"
+    },
+    {
+      "name": "Q4: cancellation succeeds with a valid supervisor approver",
+      "ok": true,
+      "detail": "",
+      "screenshot": "67-q4-cancelled.png"
+    },
+    {
+      "name": "Q4: reinstated within 30 days returns to BOUND",
+      "ok": true,
+      "detail": "",
+      "screenshot": "68-q4-reinstated.png"
+    },
+    {
+      "name": "Q4: the history table records quote, bind, cancel and reinstate",
+      "ok": true,
+      "detail": "5 events",
+      "screenshot": "69-q4-history.png"
+    },
+    {
+      "name": "Q5: a cancellation refund under 500.00 needs no approver",
+      "ok": true,
+      "detail": "",
+      "screenshot": "71-q5-cancelled-no-approver.png"
+    },
+    {
+      "name": "Policy search filtered by status lists cancelled policies",
+      "ok": true,
+      "detail": "",
+      "screenshot": "72-policies-filter-cancelled.png"
+    },
+    {
+      "name": "Seeded moratoriums and rating factors are listed",
+      "ok": true,
+      "detail": "",
+      "screenshot": "73-underwriting-overview.png"
+    },
+    {
+      "name": "A moratorium ending before it starts is refused",
+      "ok": true,
+      "detail": "",
+      "screenshot": "74-moratorium-bad-dates.png"
+    },
+    {
+      "name": "Moratorium is created",
+      "ok": true,
+      "detail": "",
+      "screenshot": "75-moratorium-created.png"
+    },
+    {
+      "name": "A quote for a property inside the moratorium is blocked",
+      "ok": true,
+      "detail": "",
+      "screenshot": "76-moratorium-blocks-quote.png"
+    },
+    {
+      "name": "Moratorium is lifted",
+      "ok": true,
+      "detail": "",
+      "screenshot": "77-moratorium-lifted.png"
+    },
+    {
+      "name": "After the lift the same quote is rated",
+      "ok": true,
+      "detail": "",
+      "screenshot": "78-moratorium-quote-after-lift.png"
+    },
+    {
+      "name": "A rating factor of 0 basis points is refused",
+      "ok": true,
+      "detail": "",
+      "screenshot": "79-rating-invalid.png"
+    },
+    {
+      "name": "Rating factor change is saved (existing quotes keep their price)",
+      "ok": true,
+      "detail": "",
+      "screenshot": "80-rating-saved.png"
+    },
+    {
+      "name": "Rating factor restored to its original value",
+      "ok": true,
+      "detail": "",
+      "screenshot": "81-rating-restored.png"
+    },
+    {
+      "name": "A bound policy inside the 60-day window can be renewed",
+      "ok": true,
+      "detail": "",
+      "screenshot": "82-renewal-created.png"
+    },
+    {
+      "name": "A second renewal for the same policy is refused",
+      "ok": true,
+      "detail": "",
+      "screenshot": "83-renewal-duplicate.png"
+    },
+    {
+      "name": "Renewal outside the 60-day window is refused",
+      "ok": true,
+      "detail": "",
+      "screenshot": "84-renewal-too-early.png"
+    },
+    {
+      "name": "A policy with no documents shows the empty state",
+      "ok": true,
+      "detail": "",
+      "screenshot": "85-documents-empty.png"
+    },
+    {
+      "name": "A disallowed file type is refused before upload",
+      "ok": true,
+      "detail": "",
+      "screenshot": "86-documents-bad-type.png"
+    },
+    {
+      "name": "A text file uploads and is listed with a document number",
+      "ok": true,
+      "detail": "",
+      "screenshot": "87-documents-uploaded.png"
+    },
+    {
+      "name": "Download returns exactly the uploaded content",
+      "ok": true,
+      "detail": "e2e-note-mxyhvepw.txt",
+      "screenshot": "88-documents-downloaded.png"
+    },
+    {
+      "name": "A policy with no letters shows the empty state",
+      "ok": true,
+      "detail": "",
+      "screenshot": "89-letters-empty.png"
+    },
+    {
+      "name": "A letter is drafted from the first template",
+      "ok": true,
+      "detail": "",
+      "screenshot": "90-letters-drafted.png"
+    },
+    {
+      "name": "The draft is marked as sent (local simulation, nothing is mailed)",
+      "ok": true,
+      "detail": "",
+      "screenshot": "91-letters-sent.png"
+    },
+    {
+      "name": "A task is created and appears in the open list",
+      "ok": true,
+      "detail": "",
+      "screenshot": "92-task-created.png"
+    },
+    {
+      "name": "A task with a past due date is flagged Overdue",
+      "ok": true,
+      "detail": "",
+      "screenshot": "93-task-overdue-flag.png"
+    },
+    {
+      "name": "A task is completed by its assignee",
+      "ok": true,
+      "detail": "",
+      "screenshot": "94-task-completed.png"
+    },
+    {
+      "name": "The Done list shows the completed task",
+      "ok": true,
+      "detail": "",
+      "screenshot": "95-task-done-list.png"
+    },
+    {
+      "name": "A record with no diary notes shows the empty state",
+      "ok": true,
+      "detail": "",
+      "screenshot": "96-diary-empty.png"
+    },
+    {
+      "name": "A diary note with a follow-up date is saved and listed",
+      "ok": true,
+      "detail": "",
+      "screenshot": "97-diary-added.png"
+    },
+    {
+      "name": "A follow-up date in the past is refused",
+      "ok": true,
+      "detail": "",
+      "screenshot": "98-diary-past-followup.png"
+    },
+    {
+      "name": "Mark read clears one unread notification",
+      "ok": true,
+      "detail": "1 unread before; row 2026-12-22T08:20:00.000Z",
+      "screenshot": "99-notification-marked-read.png"
+    },
+    {
+      "name": "Claims adjuster signs in",
+      "ok": true,
+      "detail": "",
+      "screenshot": "100-adj-dashboard.png"
+    },
+    {
+      "name": "Claim search filtered by status lists reserved claims",
+      "ok": true,
+      "detail": "",
+      "screenshot": "101-claims-filter-reserved.png"
+    },
+    {
+      "name": "FNOL with a loss date outside the policy term is refused",
+      "ok": true,
+      "detail": "The loss date falls outside the policy term",
+      "screenshot": "102-fnol-outside-term.png"
+    },
+    {
+      "name": "FNOL on a bound policy opens a claim and shows its detail",
+      "ok": true,
+      "detail": "CLM000061",
+      "screenshot": "103-claim1-opened.png"
+    },
+    {
+      "name": "Claim is assigned to an adjuster",
+      "ok": true,
+      "detail": "",
+      "screenshot": "104-claim1-assigned.png"
+    },
+    {
+      "name": "A reserve above the sum insured is refused",
+      "ok": true,
+      "detail": "",
+      "screenshot": "105-claim1-reserve-too-high.png"
+    },
+    {
+      "name": "Reserve of 12,000.00 is set and the claim becomes RESERVED",
+      "ok": true,
+      "detail": "",
+      "screenshot": "106-claim1-reserved.png"
+    },
+    {
+      "name": "A payment below 5,000.00 needs no approver",
+      "ok": true,
+      "detail": "",
+      "screenshot": "107-claim1-pay-small.png"
+    },
+    {
+      "name": "A payment of 5,000.00 or more needs an approver",
+      "ok": true,
+      "detail": "",
+      "screenshot": "108-claim1-pay-needs-approver.png"
+    },
+    {
+      "name": "A wrong approver password is refused and the session stays open",
+      "ok": true,
+      "detail": "",
+      "screenshot": "109-claim1-pay-wrong-approver.png"
+    },
+    {
+      "name": "An approver without claim approval rights is refused",
+      "ok": true,
+      "detail": "",
+      "screenshot": "110-claim1-pay-unqualified-approver.png"
+    },
+    {
+      "name": "A payment of 6,000.00 succeeds with a supervisor approver",
+      "ok": true,
+      "detail": "",
+      "screenshot": "111-claim1-pay-approved.png"
+    },
+    {
+      "name": "A payment above the outstanding reserve is refused",
+      "ok": true,
+      "detail": "",
+      "screenshot": "112-claim1-pay-over-reserve.png"
+    },
+    {
+      "name": "Paying the full reserve settles the claim",
+      "ok": true,
+      "detail": "",
+      "screenshot": "113-claim1-settled.png"
+    },
+    {
+      "name": "A recovery above the amount paid is refused",
+      "ok": true,
+      "detail": "",
+      "screenshot": "114-claim1-recovery-too-high.png"
+    },
+    {
+      "name": "A subrogation recovery is recorded",
+      "ok": true,
+      "detail": "",
+      "screenshot": "115-claim1-recovery.png"
+    },
+    {
+      "name": "A fully paid settled claim can be closed and becomes read-only",
+      "ok": true,
+      "detail": "",
+      "screenshot": "116-claim1-closed.png"
+    },
+    {
+      "name": "Claim detail lists all three payments with approvers",
+      "ok": true,
+      "detail": "3 rows",
+      "screenshot": "117-claim1-payments-table.png"
+    },
+    {
+      "name": "A second claim is opened for the fraud-review path",
+      "ok": true,
+      "detail": "CLM000062",
+      "screenshot": "118-claim2-opened.png"
+    },
+    {
+      "name": "Sending to fraud review without a note is refused",
+      "ok": true,
+      "detail": "Fraud review note is required",
+      "screenshot": "119-claim2-fraud-no-note.png"
+    },
+    {
+      "name": "The claim moves to FRAUD_REVIEW",
+      "ok": true,
+      "detail": "",
+      "screenshot": "120-claim2-fraud-review.png"
+    },
+    {
+      "name": "An adjuster cannot clear a fraud review",
+      "ok": true,
+      "detail": "",
+      "screenshot": "121-claim2-adjuster-cannot-clear.png"
+    },
+    {
+      "name": "Billing clerk signs in",
+      "ok": true,
+      "detail": "",
+      "screenshot": "122-bill-dashboard.png"
+    },
+    {
+      "name": "Open invoices are listed",
+      "ok": true,
+      "detail": "",
+      "screenshot": "123-billing-open-invoices.png"
+    },
+    {
+      "name": "Selecting an invoice opens the payment form",
+      "ok": true,
+      "detail": "",
+      "screenshot": "124-billing-select-invoice.png"
+    },
+    {
+      "name": "A part payment is recorded and the invoice stays open",
+      "ok": true,
+      "detail": "",
+      "screenshot": "125-billing-part-payment.png"
+    },
+    {
+      "name": "A payment above the outstanding balance is refused",
+      "ok": true,
+      "detail": "",
+      "screenshot": "126-billing-overpayment.png"
+    },
+    {
+      "name": "Paying the balance marks the invoice PAID",
+      "ok": true,
+      "detail": "outstanding 235.00",
+      "screenshot": "127-billing-paid-in-full.png"
+    },
+    {
+      "name": "A refund below 500.00 is issued automatically",
+      "ok": true,
+      "detail": "",
+      "screenshot": "128-billing-refund-small.png"
+    },
+    {
+      "name": "A refund of 500.00 or more needs an approver",
+      "ok": true,
+      "detail": "",
+      "screenshot": "129-billing-refund-needs-approver.png"
+    },
+    {
+      "name": "A peer clerk without approval rights cannot approve",
+      "ok": true,
+      "detail": "",
+      "screenshot": "130-billing-refund-unqualified-approver.png"
+    },
+    {
+      "name": "A refund of 600.00 succeeds with a supervisor approver",
+      "ok": true,
+      "detail": "",
+      "screenshot": "131-billing-refund-approved.png"
+    },
+    {
+      "name": "A refund larger than the premium paid is refused",
+      "ok": true,
+      "detail": "",
+      "screenshot": "132-billing-refund-too-large.png"
+    },
+    {
+      "name": "Commission by underwriter lists this month's bound premium",
+      "ok": true,
+      "detail": "",
+      "screenshot": "133-billing-commission.png"
+    },
+    {
+      "name": "Payment plan (API only): three instalment invoices are created",
+      "ok": true,
+      "detail": "status 200",
+      "screenshot": ""
+    },
+    {
+      "name": "Payment plan (API only): a second plan while invoices are open is refused",
+      "ok": true,
+      "detail": "status 409",
+      "screenshot": ""
+    },
+    {
+      "name": "The instalment invoices show on the Billing screen",
+      "ok": true,
+      "detail": "0 rows",
+      "screenshot": "134-billing-payment-plan-invoices.png"
+    },
+    {
+      "name": "Supervisor signs in",
+      "ok": true,
+      "detail": "",
+      "screenshot": "135-sup-dashboard.png"
+    },
+    {
+      "name": "Supervisor opens the claim in fraud review",
+      "ok": true,
+      "detail": "",
+      "screenshot": "136-sup-claim2-detail.png"
+    },
+    {
+      "name": "Supervisor clears the fraud flag",
+      "ok": true,
+      "detail": "",
+      "screenshot": "137-sup-claim2-cleared.png"
+    },
+    {
+      "name": "Supervisor denies the claim and it becomes read-only",
+      "ok": true,
+      "detail": "",
+      "screenshot": "138-sup-claim2-denied.png"
+    },
+    {
+      "name": "Policy register report runs and shows the generated-at line",
+      "ok": true,
+      "detail": "",
+      "screenshot": "139-report-policies.png"
+    },
+    {
+      "name": "Policy register filters by status",
+      "ok": true,
+      "detail": "",
+      "screenshot": "140-report-policies-bound.png"
+    },
+    {
+      "name": "A report with no matching rows shows the empty state",
+      "ok": true,
+      "detail": "",
+      "screenshot": "141-report-empty.png"
+    },
+    {
+      "name": "Export CSV downloads policies-report.csv with a header row",
+      "ok": true,
+      "detail": "policies-report.csv",
+      "screenshot": "142-report-csv.png"
+    },
+    {
+      "name": "Print / preview calls the browser print dialog",
+      "ok": true,
+      "detail": "",
+      "screenshot": "143-report-print.png"
+    },
+    {
+      "name": "Claims register report runs",
+      "ok": true,
+      "detail": "",
+      "screenshot": "144-report-claims.png"
+    },
+    {
+      "name": "Receivables ageing report runs with buckets",
+      "ok": true,
+      "detail": "",
+      "screenshot": "145-report-aging.png"
+    },
+    {
+      "name": "Seeded treaties and cessions are listed",
+      "ok": true,
+      "detail": "",
+      "screenshot": "146-reinsurance-overview.png"
+    },
+    {
+      "name": "A new treaty is created and listed",
+      "ok": true,
+      "detail": "",
+      "screenshot": "147-reinsurance-treaty-created.png"
+    },
+    {
+      "name": "A duplicate treaty code is refused",
+      "ok": true,
+      "detail": "A treaty with this code already exists",
+      "screenshot": "148-reinsurance-treaty-duplicate.png"
+    },
+    {
+      "name": "Cessions export downloads a CSV file",
+      "ok": true,
+      "detail": "reinsurance-cessions.csv",
+      "screenshot": "149-reinsurance-export.png"
+    },
+    {
+      "name": "Audit log search by outcome shows the failed sign-ins",
+      "ok": true,
+      "detail": "",
+      "screenshot": "150-audit-failures.png"
+    },
+    {
+      "name": "Audit log search by actor shows the supervisor's approvals",
+      "ok": true,
+      "detail": "",
+      "screenshot": "151-audit-by-actor.png"
+    },
+    {
+      "name": "The audit log never contains passwords",
+      "ok": true,
+      "detail": "",
+      "screenshot": "152-audit-no-secrets.png"
+    },
+    {
+      "name": "Batch job \"Renewal quotes\" runs and reports SUCCEEDED",
+      "ok": true,
+      "detail": "",
+      "screenshot": "153-job-renewal.png"
+    },
+    {
+      "name": "Batch job \"Policy expiration\" runs and reports SUCCEEDED",
+      "ok": true,
+      "detail": "",
+      "screenshot": "154-job-expiration.png"
+    },
+    {
+      "name": "Batch job \"Fraud review escalation\" runs and reports SUCCEEDED",
+      "ok": true,
+      "detail": "",
+      "screenshot": "155-job-fraud.png"
+    },
+    {
+      "name": "Batch job \"Overdue invoices\" runs and reports SUCCEEDED",
+      "ok": true,
+      "detail": "",
+      "screenshot": "156-job-payment.png"
+    },
+    {
+      "name": "Batch job \"Reserve review\" runs and reports SUCCEEDED",
+      "ok": true,
+      "detail": "",
+      "screenshot": "157-job-reserve.png"
+    },
+    {
+      "name": "Batch job \"Overdue task reminders\" runs and reports SUCCEEDED",
+      "ok": true,
+      "detail": "",
+      "screenshot": "158-job-tasks.png"
+    },
+    {
+      "name": "Job history lists the six runs",
+      "ok": true,
+      "detail": "",
+      "screenshot": "159-job-history.png"
+    },
+    {
+      "name": "Configuration tab shows the settings (no secrets)",
+      "ok": true,
+      "detail": "",
+      "screenshot": "160-admin-configuration.png"
+    },
+    {
+      "name": "Administrator has read access but no create forms on Customers",
+      "ok": true,
+      "detail": "",
+      "screenshot": "161-admin-customers-readonly.png"
+    },
+    {
+      "name": "The job raised a notification for the overdue task",
+      "ok": true,
+      "detail": "",
+      "screenshot": "162-notification-overdue-task.png"
+    },
+    {
+      "name": "Mark read reduces the unread count",
+      "ok": true,
+      "detail": "4 -> 3",
+      "screenshot": "163-notification-read.png"
+    },
+    {
+      "name": "admin: menu matches the role",
+      "ok": true,
+      "detail": "Dashboard, Customers, Policies, Claims, Billing, Underwriting, Reinsurance, Documents, Tasks and diary, Reports, Administration, My password",
+      "screenshot": "164-menu-admin.png"
+    },
+    {
+      "name": "uw.lee: menu matches the role",
+      "ok": true,
+      "detail": "Dashboard, Customers, Policies, Underwriting, Documents, Tasks and diary, Reports, My password",
+      "screenshot": "165-menu-uw-lee.png"
+    },
+    {
+      "name": "adj.morgan: menu matches the role",
+      "ok": true,
+      "detail": "Dashboard, Customers, Policies, Claims, Documents, Tasks and diary, Reports, My password",
+      "screenshot": "166-menu-adj-morgan.png"
+    },
+    {
+      "name": "bill.garcia: menu matches the role",
+      "ok": true,
+      "detail": "Dashboard, Customers, Policies, Claims, Billing, Documents, Tasks and diary, Reports, My password",
+      "screenshot": "167-menu-bill-garcia.png"
+    },
+    {
+      "name": "sup.novak: menu matches the role",
+      "ok": true,
+      "detail": "Dashboard, Customers, Policies, Claims, Billing, Underwriting, Reinsurance, Documents, Tasks and diary, Reports, Administration, My password",
+      "screenshot": "168-menu-sup-novak.png"
+    },
+    {
+      "name": "viewer.okafor: menu matches the role",
+      "ok": true,
+      "detail": "Dashboard, Customers, Policies, Claims, Billing, Underwriting, Reinsurance, Documents, Reports, My password",
+      "screenshot": "169-menu-viewer-okafor.png"
+    },
+    {
+      "name": "Viewer can read customers but sees no New customer form",
+      "ok": true,
+      "detail": "",
+      "screenshot": "170-viewer-customers-readonly.png"
+    },
+    {
+      "name": "Viewer sees a policy but none of its actions or the quote form",
+      "ok": true,
+      "detail": "",
+      "screenshot": "171-viewer-policy-readonly.png"
+    },
+    {
+      "name": "Viewer sees documents but no upload form",
+      "ok": true,
+      "detail": "",
+      "screenshot": "172-viewer-documents-readonly.png"
+    },
+    {
+      "name": "API: a request with no token is rejected (401)",
+      "ok": true,
+      "detail": "status 401",
+      "screenshot": ""
+    },
+    {
+      "name": "API: a malformed token is rejected (401)",
+      "ok": true,
+      "detail": "status 401",
+      "screenshot": ""
+    },
+    {
+      "name": "API: a viewer cannot create a customer even by calling the API (403)",
+      "ok": true,
+      "detail": "status 403",
+      "screenshot": ""
+    },
+    {
+      "name": "API: a viewer cannot read the user list (403)",
+      "ok": true,
+      "detail": "status 403",
+      "screenshot": ""
+    },
+    {
+      "name": "API: after logout the token no longer works (401)",
+      "ok": true,
+      "detail": "logout 200, then 401",
+      "screenshot": ""
+    },
+    {
+      "name": "API: a supervisor cannot approve their own refund (403)",
+      "ok": true,
+      "detail": "status 403",
+      "screenshot": ""
+    },
+    {
+      "name": "API: an unknown route returns a JSON 404 without a stack trace",
+      "ok": true,
+      "detail": "status 404",
+      "screenshot": ""
+    },
+    {
+      "name": "Static files: a path-traversal request does not leak package.json",
+      "ok": true,
+      "detail": "status 404",
+      "screenshot": ""
+    },
+    {
+      "name": "Keyboard: Tab then Enter on a menu item opens that screen",
+      "ok": true,
+      "detail": "",
+      "screenshot": "173-keyboard-navigation.png"
+    },
+    {
+      "name": "Every form control has a label and every button has a name",
+      "ok": true,
+      "detail": "5 screens checked",
+      "screenshot": "174-accessibility-labels.png"
+    },
+    {
+      "name": "Page has a language, a main landmark and a labelled navigation",
+      "ok": true,
+      "detail": "lang=en nav=Main",
+      "screenshot": ""
+    },
+    {
+      "name": "API unavailable shows a safe message with no stack trace or SQL",
+      "ok": true,
+      "detail": "",
+      "screenshot": "175-api-unavailable.png"
+    },
+    {
+      "name": "No unexpected browser console errors (failed requests expected in refusal tests)",
+      "ok": true,
+      "detail": "",
+      "screenshot": ""
+    }
+  ]
+}

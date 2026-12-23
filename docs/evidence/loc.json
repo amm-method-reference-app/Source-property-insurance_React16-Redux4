@@ -1,0 +1,507 @@
+{
+  "totals": {
+    "config": {
+      "physical": 228,
+      "code": 198,
+      "files": 9
+    },
+    "design": {
+      "physical": 82,
+      "code": 82,
+      "files": 2
+    },
+    "app": {
+      "physical": 6909,
+      "code": 5995,
+      "files": 61
+    },
+    "sql": {
+      "physical": 343,
+      "code": 297,
+      "files": 1
+    },
+    "tests": {
+      "physical": 4472,
+      "code": 3925,
+      "files": 22
+    }
+  },
+  "appTestCode": 9920,
+  "files": {
+    ".babelrc": {
+      "category": "config",
+      "physical": 6,
+      "code": 6
+    },
+    ".env.example": {
+      "category": "config",
+      "physical": 17,
+      "code": 16
+    },
+    ".gitignore": {
+      "category": "config",
+      "physical": 7,
+      "code": 7
+    },
+    "client/index.html": {
+      "category": "design",
+      "physical": 13,
+      "code": 13
+    },
+    "client/src/App.js": {
+      "category": "app",
+      "physical": 99,
+      "code": 93
+    },
+    "client/src/components/ApproverFields.js": {
+      "category": "app",
+      "physical": 28,
+      "code": 20
+    },
+    "client/src/components/DataTable.js": {
+      "category": "app",
+      "physical": 52,
+      "code": 46
+    },
+    "client/src/components/Field.js": {
+      "category": "app",
+      "physical": 25,
+      "code": 20
+    },
+    "client/src/components/Notice.js": {
+      "category": "app",
+      "physical": 17,
+      "code": 14
+    },
+    "client/src/index.js": {
+      "category": "app",
+      "physical": 16,
+      "code": 13
+    },
+    "client/src/lib/api.js": {
+      "category": "app",
+      "physical": 52,
+      "code": 42
+    },
+    "client/src/lib/download.js": {
+      "category": "app",
+      "physical": 14,
+      "code": 12
+    },
+    "client/src/lib/files.js": {
+      "category": "app",
+      "physical": 62,
+      "code": 46
+    },
+    "client/src/lib/format.js": {
+      "category": "app",
+      "physical": 26,
+      "code": 18
+    },
+    "client/src/lib/permissions.js": {
+      "category": "app",
+      "physical": 24,
+      "code": 19
+    },
+    "client/src/lib/ViewBase.js": {
+      "category": "app",
+      "physical": 66,
+      "code": 48
+    },
+    "client/src/store/actions.js": {
+      "category": "app",
+      "physical": 36,
+      "code": 28
+    },
+    "client/src/store/index.js": {
+      "category": "app",
+      "physical": 12,
+      "code": 9
+    },
+    "client/src/store/session.js": {
+      "category": "app",
+      "physical": 30,
+      "code": 23
+    },
+    "client/src/store/ui.js": {
+      "category": "app",
+      "physical": 26,
+      "code": 19
+    },
+    "client/src/styles/app.css": {
+      "category": "design",
+      "physical": 69,
+      "code": 69
+    },
+    "client/src/views/AccountView.js": {
+      "category": "app",
+      "physical": 50,
+      "code": 45
+    },
+    "client/src/views/AdminView.js": {
+      "category": "app",
+      "physical": 227,
+      "code": 206
+    },
+    "client/src/views/BillingView.js": {
+      "category": "app",
+      "physical": 138,
+      "code": 125
+    },
+    "client/src/views/ClaimsView.js": {
+      "category": "app",
+      "physical": 216,
+      "code": 201
+    },
+    "client/src/views/CustomersView.js": {
+      "category": "app",
+      "physical": 150,
+      "code": 138
+    },
+    "client/src/views/DashboardView.js": {
+      "category": "app",
+      "physical": 83,
+      "code": 77
+    },
+    "client/src/views/DocumentsView.js": {
+      "category": "app",
+      "physical": 227,
+      "code": 208
+    },
+    "client/src/views/LoginView.js": {
+      "category": "app",
+      "physical": 41,
+      "code": 37
+    },
+    "client/src/views/PoliciesView.js": {
+      "category": "app",
+      "physical": 217,
+      "code": 201
+    },
+    "client/src/views/ReinsuranceView.js": {
+      "category": "app",
+      "physical": 151,
+      "code": 136
+    },
+    "client/src/views/ReportsView.js": {
+      "category": "app",
+      "physical": 97,
+      "code": 88
+    },
+    "client/src/views/UnderwritingView.js": {
+      "category": "app",
+      "physical": 248,
+      "code": 230
+    },
+    "client/src/views/WorkflowView.js": {
+      "category": "app",
+      "physical": 253,
+      "code": 232
+    },
+    "jest.config.js": {
+      "category": "config",
+      "physical": 23,
+      "code": 16
+    },
+    "package.json": {
+      "category": "config",
+      "physical": 41,
+      "code": 41
+    },
+    "scripts/db-cli.js": {
+      "category": "app",
+      "physical": 70,
+      "code": 57
+    },
+    "scripts/env-check.ps1": {
+      "category": "config",
+      "physical": 47,
+      "code": 38
+    },
+    "scripts/loc.js": {
+      "category": "app",
+      "physical": 140,
+      "code": 105
+    },
+    "scripts/start-demo.ps1": {
+      "category": "config",
+      "physical": 35,
+      "code": 30
+    },
+    "scripts/stop-demo.ps1": {
+      "category": "config",
+      "physical": 21,
+      "code": 18
+    },
+    "server/config.js": {
+      "category": "app",
+      "physical": 49,
+      "code": 39
+    },
+    "server/db/database.js": {
+      "category": "app",
+      "physical": 176,
+      "code": 143
+    },
+    "server/db/init.js": {
+      "category": "app",
+      "physical": 124,
+      "code": 105
+    },
+    "server/db/schema.sql": {
+      "category": "sql",
+      "physical": 343,
+      "code": 297
+    },
+    "server/db/seed.js": {
+      "category": "app",
+      "physical": 555,
+      "code": 493
+    },
+    "server/domain/dates.js": {
+      "category": "app",
+      "physical": 53,
+      "code": 42
+    },
+    "server/domain/lifecycle.js": {
+      "category": "app",
+      "physical": 57,
+      "code": 49
+    },
+    "server/domain/money.js": {
+      "category": "app",
+      "physical": 62,
+      "code": 47
+    },
+    "server/domain/moratorium.js": {
+      "category": "app",
+      "physical": 23,
+      "code": 13
+    },
+    "server/domain/rating.js": {
+      "category": "app",
+      "physical": 96,
+      "code": 79
+    },
+    "server/domain/validation.js": {
+      "category": "app",
+      "physical": 88,
+      "code": 74
+    },
+    "server/errors.js": {
+      "category": "app",
+      "physical": 34,
+      "code": 27
+    },
+    "server/http/app.js": {
+      "category": "app",
+      "physical": 260,
+      "code": 218
+    },
+    "server/index.js": {
+      "category": "app",
+      "physical": 66,
+      "code": 56
+    },
+    "server/jobs/batch.js": {
+      "category": "app",
+      "physical": 234,
+      "code": 209
+    },
+    "server/logging/logger.js": {
+      "category": "app",
+      "physical": 43,
+      "code": 31
+    },
+    "server/security/password.js": {
+      "category": "app",
+      "physical": 58,
+      "code": 46
+    },
+    "server/security/permissions.js": {
+      "category": "app",
+      "physical": 63,
+      "code": 53
+    },
+    "server/services/audit.js": {
+      "category": "app",
+      "physical": 46,
+      "code": 37
+    },
+    "server/services/auth.js": {
+      "category": "app",
+      "physical": 205,
+      "code": 177
+    },
+    "server/services/billing.js": {
+      "category": "app",
+      "physical": 178,
+      "code": 158
+    },
+    "server/services/claims.js": {
+      "category": "app",
+      "physical": 293,
+      "code": 258
+    },
+    "server/services/correspondence.js": {
+      "category": "app",
+      "physical": 103,
+      "code": 88
+    },
+    "server/services/customers.js": {
+      "category": "app",
+      "physical": 128,
+      "code": 114
+    },
+    "server/services/documents.js": {
+      "category": "app",
+      "physical": 100,
+      "code": 85
+    },
+    "server/services/index.js": {
+      "category": "app",
+      "physical": 34,
+      "code": 30
+    },
+    "server/services/policies.js": {
+      "category": "app",
+      "physical": 356,
+      "code": 313
+    },
+    "server/services/reinsurance.js": {
+      "category": "app",
+      "physical": 101,
+      "code": 84
+    },
+    "server/services/reports.js": {
+      "category": "app",
+      "physical": 162,
+      "code": 144
+    },
+    "server/services/underwriting.js": {
+      "category": "app",
+      "physical": 130,
+      "code": 110
+    },
+    "server/services/workflow.js": {
+      "category": "app",
+      "physical": 139,
+      "code": 117
+    },
+    "tests/client/components.test.js": {
+      "category": "tests",
+      "physical": 191,
+      "code": 170
+    },
+    "tests/client/format-and-permissions.test.js": {
+      "category": "tests",
+      "physical": 79,
+      "code": 66
+    },
+    "tests/client/store-and-api.test.js": {
+      "category": "tests",
+      "physical": 174,
+      "code": 152
+    },
+    "tests/client/views.test.js": {
+      "category": "tests",
+      "physical": 437,
+      "code": 393
+    },
+    "tests/e2e/acceptance.js": {
+      "category": "tests",
+      "physical": 259,
+      "code": 212
+    },
+    "tests/e2e/full-e2e.js": {
+      "category": "tests",
+      "physical": 1026,
+      "code": 915
+    },
+    "tests/e2e/lib.js": {
+      "category": "tests",
+      "physical": 295,
+      "code": 251
+    },
+    "tests/server/helpers.js": {
+      "category": "tests",
+      "physical": 84,
+      "code": 70
+    },
+    "tests/server/integration/jobs.test.js": {
+      "category": "tests",
+      "physical": 134,
+      "code": 114
+    },
+    "tests/server/integration/lifecycle-and-reset.test.js": {
+      "category": "tests",
+      "physical": 172,
+      "code": 150
+    },
+    "tests/server/integration/persistence-and-seed.test.js": {
+      "category": "tests",
+      "physical": 229,
+      "code": 204
+    },
+    "tests/server/integration/sessions-and-lockout.test.js": {
+      "category": "tests",
+      "physical": 74,
+      "code": 64
+    },
+    "tests/server/integration/work-areas.test.js": {
+      "category": "tests",
+      "physical": 370,
+      "code": 327
+    },
+    "tests/server/integration/workflows.test.js": {
+      "category": "tests",
+      "physical": 466,
+      "code": 403
+    },
+    "tests/server/unit/csv-and-logging.test.js": {
+      "category": "tests",
+      "physical": 78,
+      "code": 74
+    },
+    "tests/server/unit/dates.test.js": {
+      "category": "tests",
+      "physical": 45,
+      "code": 41
+    },
+    "tests/server/unit/lifecycle.test.js": {
+      "category": "tests",
+      "physical": 48,
+      "code": 43
+    },
+    "tests/server/unit/money.test.js": {
+      "category": "tests",
+      "physical": 78,
+      "code": 69
+    },
+    "tests/server/unit/password.test.js": {
+      "category": "tests",
+      "physical": 54,
+      "code": 46
+    },
+    "tests/server/unit/permissions.test.js": {
+      "category": "tests",
+      "physical": 47,
+      "code": 43
+    },
+    "tests/server/unit/rating.test.js": {
+      "category": "tests",
+      "physical": 70,
+      "code": 60
+    },
+    "tests/server/unit/validation.test.js": {
+      "category": "tests",
+      "physical": 62,
+      "code": 58
+    },
+    "webpack.config.js": {
+      "category": "config",
+      "physical": 31,
+      "code": 26
+    }
+  }
+}
